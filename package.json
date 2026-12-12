@@ -1,6 +1,6 @@
 {
   "name": "@webship.co/workspace-appsmith",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Appsmith for Webship Workspace: the builder (`cmd-appsmith-project.sh`, a site of the low-code app builder's Community Edition from its official image at the current release, as a service of the project capped at 3 GB, with its first account, the default accounts, the workspace Webship with each account in its role, and the test app Webship Orders, made through the site's own setup form and API) and the CLI tool that runs appsmithctl in the site's container in every sites folder, the default accounts, the Appsmith step pack wired into the testing setup, and its AI items in their folders: two agents, a skill, a command and two prompts.",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
