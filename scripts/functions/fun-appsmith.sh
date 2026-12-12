@@ -156,11 +156,13 @@ function appsmith_base_url() {
   sed -n 's/^  - APPSMITH_URL=//p' "${1:-.}/.ddev/config.appsmith.yaml" ;
 }
 
-# Wait until the site answers its health check (all its services up), from inside the web container.
+# Wait until the site answers its health check (all its services up) and its API answers who is signed in (its
+# database ready: the health check can pass a moment before), from inside the web container.
 function appsmith_wait() {
   local attempt ;
   for attempt in $(seq 1 180) ; do
-    if ddev exec "curl -fsS ${APPSMITH_SERVICE}/api/v1/health" < /dev/null 2>/dev/null | grep -q '"success":true' ; then
+    if ddev exec "curl -fsS ${APPSMITH_SERVICE}/api/v1/health" < /dev/null 2>/dev/null | grep -q '"success":true' \
+      && ddev exec "curl -fsS -o /dev/null ${APPSMITH_SERVICE}/api/v1/users/me" < /dev/null > /dev/null 2>&1 ; then
       return 0 ;
     fi
     sleep 3 ;
