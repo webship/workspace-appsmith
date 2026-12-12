@@ -1,0 +1,10 @@
+[
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):",
+  "\"` runs the site's own CLI in its container (backup, restore, export_db),",
+  "` says what the site is; `--appsmithctl \"",
+  "` sets up webship-js with the Appsmith step pack; `--run` runs the suite.",
+  "`bash cmd-appsmith-project.sh",
+  "`bash cmd-tools-appsmith-cli.sh",
+  "`bash cmd-tools-testing.sh",
+  "as a service of a generic DDEV project capped at 3 GB (it uses about 1.5 GB; the image is about 2.5 GB on disk), at https://"
+]

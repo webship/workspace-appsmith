@@ -1,0 +1,12 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  "\"` runs the site's own CLI in its container (backup, restore, export_db),": "\"` يشغّل أداة سطر الأوامر الخاصة بالموقع في حاويته (backup وrestore وexport_db)،",
+  "` says what the site is; `--appsmithctl \"": "` يبيّن ماهية الموقع؛ و`--appsmithctl \"",
+  "` sets up webship-js with the Appsmith step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Appsmith؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-appsmith-project.sh": "`bash cmd-appsmith-project.sh",
+  "`bash cmd-tools-appsmith-cli.sh": "`bash cmd-tools-appsmith-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "as a service of a generic DDEV project capped at 3 GB (it uses about 1.5 GB; the image is about 2.5 GB on disk), at https://": "خدمةً في مشروع DDEV عام بحدّ ذاكرة 3 GB (يستهلك نحو 1.5 GB؛ والصورة نحو 2.5 GB على القرص)، على https://",
+  "Appsmith": "Appsmith",
+  "A builder for Appsmith sites (the Community Edition) with the default accounts and a test app, and the appsmithctl tool": "منشئ لمواقع Appsmith (إصدار المجتمع) مع الحسابات الافتراضية وتطبيق اختبار، وأداة appsmithctl"
+}
